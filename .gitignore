@@ -1,0 +1,8 @@
+# Önizleme sunucusu ve yerel yapılandırma
+.claude/
+
+# Ham WhatsApp fotoğrafları (yalnızca assets/img içindeki seçili görseller yayınlanır)
+WhatsApp Image*.jpeg
+
+# Kullanılmayan/yer tutucu dosyalar
+assets/img/README.txt

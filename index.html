@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yalçın Bey'in Bağı — Üzüm, Asma Yaprağı, Pekmez</title>
+  <meta name="description" content="Atadan bugünlere, kadın emeğiyle hazırlanan doğal ve taze ürünler: sultani üzüm, asma yaprağı ve mis kokulu pekmez." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark">🍃</span>
+        <span class="brand-name">Yalçın Bey'in Bağı</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Menüyü aç/kapat" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="site-nav" id="siteNav">
+        <a href="#urunler">Ürünler</a>
+        <a href="#hikaye">Hikayemiz</a>
+        <a href="#iletisim">İletişim</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-overlay"></div>
+    <div class="container hero-inner">
+      <p class="hero-eyebrow">Doğal · Taze · El Emeği</p>
+      <h1 class="hero-title">Atadan bugünlere,<br />kadın emeğiyle.</h1>
+      <p class="hero-sub">
+        Bağlarımızdan sofranıza; sultani üzüm, özenle hazırlanan asma yaprağı ve
+        mis kokulu pekmez. Doğal, katkısız ve taze.
+      </p>
+      <a href="#urunler" class="btn btn-primary">Ürünleri Keşfet</a>
+    </div>
+  </section>
+
+  <!-- ÜRÜNLER -->
+  <section class="section" id="urunler">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Ürünlerimiz</p>
+        <h2>Toprağın bereketi, elin emeği</h2>
+        <p class="section-lead">Her biri özenle, geleneksel yöntemlerle hazırlanır.</p>
+      </div>
+
+      <div class="filters" id="filters">
+        <button class="filter-btn is-active" data-filter="all">Tümü</button>
+        <button class="filter-btn" data-filter="uzum">Üzüm</button>
+        <button class="filter-btn" data-filter="yaprak">Asma Yaprağı</button>
+      </div>
+
+      <div class="product-grid" id="productGrid">
+
+        <!-- Asma Yaprağı -->
+        <article class="card" data-category="yaprak">
+          <div class="card-media">
+            <img src="assets/img/asma-yapragi.jpg" alt="Taze toplanmış asma yaprağı, istiflenmiş" loading="lazy" />
+          </div>
+          <div class="card-body">
+            <h3>Asma Yaprağı</h3>
+            <p>Taze toplanan asma yaprakları, lezzetini ve dokusunu koruyarak hazırlanır.</p>
+            <ul class="tags">
+              <li>Kuru basım · Cam kavanoz</li>
+              <li>Vakumlu</li>
+              <li>Salamura</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Taze Üzüm -->
+        <article class="card" data-category="uzum">
+          <div class="card-media">
+            <img src="assets/img/taze-uzum.jpg" alt="Bağda taze sultani üzüm salkımları" loading="lazy" />
+          </div>
+          <div class="card-body">
+            <h3>Taze Sultani Üzüm</h3>
+            <p>Çekirdeksiz sultani çeşidi; tatlı, sulu ve mevsiminde taze toplanır.</p>
+            <ul class="tags">
+              <li>Çekirdeksiz</li>
+              <li>Mevsiminde taze</li>
+            </ul>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- HİKAYEMİZ -->
+  <section class="section section-story" id="hikaye">
+    <div class="container story-inner">
+      <div class="story-media">
+        <img src="assets/img/uzum-hasat.jpg" alt="Bağ hasadında toplanan taze üzüm" loading="lazy" />
+      </div>
+      <div class="story-text">
+        <p class="eyebrow">Hikayemiz</p>
+        <h2>Kuşaktan kuşağa, aynı özenle</h2>
+        <p>
+          Bağlarımızda yetişen ürünler, anneannelerimizden öğrendiğimiz yöntemlerle,
+          kadın elinin emeğiyle hazırlanır. Her kavanozda bir gelenek, her tatta bir
+          hikâye saklı.
+        </p>
+        <p>
+          Katkı maddesi yok, acele yok. Yalnızca toprağın bereketi, mevsimin tazeliği
+          ve emeğe duyulan saygı var. Sofranıza doğallığı taşımak için buradayız.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- İLETİŞİM -->
+  <section class="section" id="iletisim">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">İletişim</p>
+        <h2>Sipariş ve bilgi için ulaşın</h2>
+        <p class="section-lead">Ürünlerimiz hakkında merak ettiklerinizi yanıtlamaktan memnuniyet duyarız.</p>
+      </div>
+
+      <div class="contact-grid">
+        <a class="contact-card" href="tel:+905436109363">
+          <span class="contact-ic">📞</span>
+          <span class="contact-label">Telefon</span>
+          <span class="contact-val">+90 543 610 93 63</span>
+        </a>
+        <a class="contact-card" href="https://wa.me/905436109363" target="_blank" rel="noopener">
+          <span class="contact-ic">💬</span>
+          <span class="contact-label">WhatsApp</span>
+          <span class="contact-val">Mesaj gönderin</span>
+        </a>
+        <a class="contact-card" href="mailto:sema.ozgu@gmail.com">
+          <span class="contact-ic">✉️</span>
+          <span class="contact-label">E-posta</span>
+          <span class="contact-val">sema.ozgu@gmail.com</span>
+        </a>
+        <div class="contact-card">
+          <span class="contact-ic">📍</span>
+          <span class="contact-label">Adres</span>
+          <span class="contact-val">Kavaklıdere, Alaşehir / Manisa</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark">🍃</span> Yalçın Bey'in Bağı
+      </div>
+      <p class="footer-tag">Atadan bugünlere, kadın emeğiyle — doğal ve taze.</p>
+      <nav class="footer-nav">
+        <a href="#urunler">Ürünler</a>
+        <a href="#hikaye">Hikayemiz</a>
+        <a href="#iletisim">İletişim</a>
+      </nav>
+      <p class="footer-copy">© <span id="year"></span> Yalçın Bey'in Bağı. Tüm hakları saklıdır.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
